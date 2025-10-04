@@ -1,0 +1,174 @@
+html {
+
+    background:#d4c1c1;
+}
+
+#header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  height: 230px;
+}
+
+#contenedor, #subtitulos{
+  font: 30px;
+  align-content: center;
+}
+
+header {
+    padding: 1rem;
+    color: white;
+    text-align: left;
+    font-size: 40px;
+    background-image: "img_003.webp";
+}
+#logo img {
+  width: 200px;
+  height: 100px;
+  margin: 5px;
+  float: middle;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#logo img {
+  width: 200px;
+  height: 100px;
+  margin: 5px;
+  float: left;
+}
+
+/* --- MENÚ PRINCIPAL --- */
+#menu {
+  text-align: center;
+  width: 100%;
+  margin: 0;
+}
+
+#menu ul {
+  list-style: none;
+  display: flex; /* ✅ más estable */
+  justify-content: center;
+  background-color: #2e2b2b;
+  padding: 0;
+  margin: 0;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+#menu ul li {
+  position: relative;
+  padding: 20px 40px;
+  color: white;
+}
+
+#menu ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-family: 'sofiapro-light';
+}
+
+#menu ul li:hover {
+  background: linear-gradient(to right, #d45c0c, #fdab84, #d45c0c);
+  color: #c2aaaa;
+}
+
+/* --- SUBMENÚS --- */
+#menu ul ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 180px; /* ✅ da ancho fijo */
+  background: #2e2b2b;
+  padding: 0;
+  margin: 0;
+  z-index: 1000; /* ✅ asegura que esté arriba */
+}
+
+#menu ul ul li {
+  display: block;
+  padding: 10px 20px;
+}
+
+#menu ul ul li a {
+  font-size: 15px;
+  display: block;
+}
+
+#menu ul li:hover > ul {
+  display: block;
+}
+
+/* --- SUBSUBMENÚS --- */
+#menu ul ul ul {
+  top: 0;
+  left: 100%;
+}
+
+#contenedor {
+  display: flex;
+  font-size: 20px;
+  align-items: center;
+  gap: 20px;
+  margin-left: 200px;
+  margin-right: 200px;
+
+}
+#txt{
+  background-color: #b8acac;
+  border: 1px solid;
+}
+#contenedor img {
+  width: 400px;
+  height: auto;
+  border: 5px solid;
+  border-color: black;
+  padding: 10px;
+}
+
+#contenedor, #subtitulos{
+  font: px;
+  align-content: center;
+}
+
+#menu ul ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #2e2b2b;
+  padding: 0;
+}
+
+#menu ul ul li {
+  display: block;
+  width: 100%;
+}
+
+#menu ul ul a {
+  line-height: 100%;
+  padding: 5px;
+  font-size: 15Px;
+}
+
+#menu ul ul ul {
+  top: 0;
+  left: 100%;
+}
+
+#menu ul li:hover > ul {
+  display: block;
+}
+#politica {
+  text-align: center;
+  font-size: 10 px;
+  margin-top: 20px;
+  margin-bottom: 100px;
+}
